@@ -1,0 +1,25 @@
+{
+  "moneda_base": "COP",
+  "tasas": [
+    {
+      "moneda_origen": "COP",
+      "moneda_base": "COP",
+      "tasa": 1.0
+    },
+    {
+      "moneda_origen": "USD",
+      "moneda_base": "COP",
+      "tasa": 4100.0
+    },
+    {
+      "moneda_origen": "EUR",
+      "moneda_base": "COP",
+      "tasa": 4500.0
+    },
+    {
+      "moneda_origen": "MXN",
+      "moneda_base": "COP",
+      "tasa": 210.0
+    }
+  ]
+}

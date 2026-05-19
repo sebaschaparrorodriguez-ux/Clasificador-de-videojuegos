@@ -1,0 +1,39 @@
+[
+    {
+        "fecha": "2026-05-15",
+        "monto": 50000.0,
+        "categoria": "Comida",
+        "descripcion": "Hamburguesa mcdonald"
+    },
+    {
+        "fecha": "2026-05-15",
+        "monto": 3500000.0,
+        "categoria": "Tecnologia",
+        "descripcion": "Grafica RTX 4060ti"
+    },
+    {
+        "fecha": "2026-05-15",
+        "monto": 49000.0,
+        "categoria": "Comida",
+        "descripcion": "mercado"
+    },
+    {
+        "fecha": "2026-05-15",
+        "monto": 62400.0,
+        "categoria": "Paseo",
+        "descripcion": "viaje bucara"
+    },
+    {
+        "fecha": "2026-05-15",
+        "monto": 5000.0,
+        "categoria": "Comida",
+        "descripcion": "chocorramo"
+    },
+    {
+        "fecha": "2026-05-19",
+        "monto": 235000.0,
+        "categoria": "Comida",
+        "descripcion": "hamburguesa",
+        "moneda": "USD"
+    }
+]
